@@ -5,6 +5,12 @@ MobilityAPI
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![OGC API – Moving Features](https://img.shields.io/badge/OGC%20API-Moving%20Features-green.svg)](https://docs.ogc.org/is/22-003r3/22-003r3.html)
 
+> **This Python server is not maintained.** Use [MobilityAPI](https://github.com/MobilityDB/MobilityAPI),
+> the Go server: it serves every endpoint this one does (GET, POST, PUT and DELETE on collections and
+> moving features), runs as one binary with no Python or PyMEOS to install, and adds binary responses,
+> a streaming NDJSON and Parquet export, and DuckDB and Spark backends, under a conformance suite
+> that runs against MobilityDB master. This repository stays readable as it is.
+
 An open-source implementation of the [OGC API – Moving Features Standard](https://docs.ogc.org/is/22-003r3/22-003r3.html), built on top of [MobilityDB](https://github.com/MobilityDB/MobilityDB/).
 
 <img src="doc/images/mobilitydb-logo.svg" width="200" alt="MobilityDB Logo" />
@@ -27,7 +33,7 @@ It runs on top of MobilityDB and consumes [PyMEOS](https://github.com/MobilityDB
 
 ## Status
 
-This project is under active development. Existing endpoints implement the core OGC API – Moving Features Standard; coverage of the standard is being progressively extended. See [open issues](https://github.com/MobilityDB/MobilityAPI/issues) for the current roadmap and [discussions](https://github.com/MobilityDB/MobilityAPI/discussions) for design conversations.
+This project is not maintained: its endpoints implement the core OGC API – Moving Features Standard as they stand, and [MobilityAPI](https://github.com/MobilityDB/MobilityAPI), the Go server, carries the standard forward. See its [open issues](https://github.com/MobilityDB/MobilityAPI/issues) for the roadmap.
 
 ## Features
 
